@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="InsuranceRegression" tests="12" failures="10" errors="0" skipped="0">
+  <testcase classname="PaymentServiceTest" name="testPaymentWithValidPolicy" time="1.2">
+    <failure type="NullPointerException" message="NullPointerException">java.lang.NullPointerException: policy.getPremium() returned null
+ at com.insurance.PaymentService.calculatePremium(PaymentService.java:142)
+HTTP 500</failure>
+  </testcase>
+  <testcase classname="ClaimsApiTest" name="testClaimAmountCalculation" time="1.2">
+    <failure type="AssertionError" message="AssertionError">expected 15000 but was 12000
+ at com.insurance.ClaimsApiTest.verifyAmount(ClaimsApiTest.java:81)</failure>
+  </testcase>
+  <testcase classname="LoginUITest" name="testSubmitLogin" time="1.2">
+    <failure type="NoSuchElementException" message="NoSuchElementException">org.openqa.selenium.NoSuchElementException: Unable to locate #login-submit
+ at pages.LoginPage.submit(LoginPage.java:48)</failure>
+  </testcase>
+  <testcase classname="PolicyUITest" name="testRenewalButton" time="1.2">
+    <failure type="StaleElementReferenceException" message="StaleElementReferenceException">org.openqa.selenium.StaleElementReferenceException: element detached after DOM refresh</failure>
+  </testcase>
+  <testcase classname="CustomerDataTest" name="testCreateCustomer" time="1.2">
+    <failure type="SQLIntegrityConstraintViolationException" message="SQLIntegrityConstraintViolationException">duplicate key for customer_id=1024; fixture initialization failed</failure>
+  </testcase>
+  <testcase classname="PolicyDataTest" name="testRenewExistingPolicy" time="1.2">
+    <failure type="FixtureError" message="FixtureError">fixture policy_renewal_001 not found in seeded database</failure>
+  </testcase>
+  <testcase classname="DatabaseHealthTest" name="testDatabaseConnection" time="1.2">
+    <failure type="ConnectException" message="ConnectException">java.net.ConnectException: Connection refused
+ database unavailable at qa-db:5432</failure>
+  </testcase>
+  <testcase classname="GatewayHealthTest" name="testGatewayAvailability" time="1.2">
+    <failure type="ServiceUnavailable" message="ServiceUnavailable">HTTP 503 Service Unavailable
+ upstream gateway health check failed</failure>
+  </testcase>
+  <testcase classname="CheckoutTest" name="testCheckoutCompletion" time="1.2">
+    <failure type="TimeoutException" message="TimeoutException">Operation timed out after 30 seconds; no correlated logs available</failure>
+  </testcase>
+  <testcase classname="PolicySearchTest" name="testSearchResults" time="1.2">
+    <failure type="AssertionError" message="AssertionError">expected 3 but was 0
+ missing test data for search scenario</failure>
+  </testcase>
+  <testcase classname="SmokeTest" name="testValidLogin" time="0.5" />
+  <testcase classname="SmokeTest" name="testPolicyDetails" time="0.5" />
+</testsuite>
